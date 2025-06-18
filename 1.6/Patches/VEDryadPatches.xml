@@ -1,0 +1,17 @@
+<Patch>
+
+  <!-- <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[contains(defName, 'VDE_Dryad')]/comps/li[@Class="VanillaIdeologyExpanded_Dryads"]/requiredCount</xpath>
+    <value>
+      <requiredCount>4</requiredCount>
+    </value>
+  </Operation> -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="VDE_Dryad_Stonedigger"]/statBases</xpath>
+    <value>
+      <MiningSpeed>0.5</MiningSpeed>
+    </value>
+  </Operation>
+
+</Patch>
