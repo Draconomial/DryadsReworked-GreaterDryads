@@ -146,7 +146,7 @@
 			<PlantWorkSpeed>0.6</PlantWorkSpeed>
 		</statBases>
 		<comps>
-			<li Class="AnimalBehaviours.CompProperties_Floating">
+			<li Class="VEF.AnimalBehaviours.CompProperties_Floating">
 			</li>
 			<!-- <li Class="AnimalBehaviours.CompProperties_Draftable">
 				<makeNonFleeingToo>true</makeNonFleeingToo>
@@ -298,7 +298,7 @@
 			<MiningSpeed>0.5</MiningSpeed>
 		</statBases>
 		<comps>
-			<li Class="AnimalBehaviours.CompProperties_InitialHediff">
+			<li Class="VEF.AnimalBehaviours.CompProperties_InitialHediff">
 				<hediffname>VDE_NoPain</hediffname>
 				<hediffseverity>1</hediffseverity>
 			</li>
@@ -455,7 +455,7 @@
 				<writeTimeLeftToSpawn>true</writeTimeLeftToSpawn>
 				<showMessageIfOwned>true</showMessageIfOwned>
 			</li>
-			<li Class="AnimalBehaviours.CompProperties_BuildPeriodically">
+			<li Class="VEF.AnimalBehaviours.CompProperties_BuildPeriodically">
 				<defOfBuilding>VDE_DryadNest</defOfBuilding>
 				<ticksToBuild>80000</ticksToBuild>
 				<onlyOneExistingPerPawn>true</onlyOneExistingPerPawn>
@@ -617,7 +617,7 @@
 				<writeTimeLeftToSpawn>true</writeTimeLeftToSpawn>
 				<showMessageIfOwned>true</showMessageIfOwned>
 			</li>
-			<li Class="AnimalBehaviours.CompProperties_AnimalProduct">
+			<li Class="VEF.AnimalBehaviours.CompProperties_AnimalProduct">
 				<resourceDef>Neutroamine</resourceDef>
 				<gatheringIntervalDays>4</gatheringIntervalDays>
 				<resourceAmount>2</resourceAmount>
@@ -774,7 +774,7 @@
 				<writeTimeLeftToSpawn>true</writeTimeLeftToSpawn>
 				<showMessageIfOwned>true</showMessageIfOwned>
 			</li>
-			<li Class="AnimalBehaviours.CompProperties_BuildPeriodically">
+			<li Class="VEF.AnimalBehaviours.CompProperties_BuildPeriodically">
 				<defOfBuilding>Plant_Berry</defOfBuilding>
 				<ticksToBuild>80000</ticksToBuild>
 				<maxBuildingsPerMap>50</maxBuildingsPerMap>
@@ -934,7 +934,7 @@
 		</statBases>
 		<comps>
 
-			<li Class="AnimalBehaviours.CompProperties_DigPeriodically">
+			<li Class="VEF.AnimalBehaviours.CompProperties_DigPeriodically">
 				<customThingToDig>			
 				</customThingToDig>
 				<customAmountToDig>				
@@ -1091,7 +1091,7 @@
 
 			<li Class="CompProperties_Spawner">
 				<thingToSpawn>Ambrosia</thingToSpawn>
-				<spawnCount>20</spawnCount>
+				<spawnCount>10</spawnCount>
 				<spawnIntervalRange>120000</spawnIntervalRange>
 				<writeTimeLeftToSpawn>true</writeTimeLeftToSpawn>
 				<showMessageIfOwned>true</showMessageIfOwned>

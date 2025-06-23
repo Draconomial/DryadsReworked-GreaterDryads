@@ -14,4 +14,12 @@
     </value>
   </Operation>
 
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="VDE_Dryad_Nectarmaker"]/comps/li[@Class="CompProperties_Spawner"]/spawnCount</xpath>
+    <value>
+      <!-- Because people kept complaining it was OP. -->
+      <spawnCount>5</spawnCount>
+    </value>
+  </Operation>
+
 </Patch>
